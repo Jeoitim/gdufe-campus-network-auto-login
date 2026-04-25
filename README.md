@@ -50,7 +50,7 @@
   一键安装脚本
 ========================================
 请输入您的学号: 2020123456
-请输入您的密码: 
+请输入您的密码: 一般是身份证后6位
 请输入网络检测间隔(秒, 默认10秒): 10
 请输入连续失败重试次数(默认3次): 3
 ```
@@ -67,8 +67,8 @@ ssh root@192.168.1.1
 mkdir -p /root/auto_login && cd /root/auto_login
 
 # 3. 下载脚本
-wget https://raw.githubusercontent.com/你的用户名/gdufe-campus-network-auto-login/main/login.sh
-wget https://raw.githubusercontent.com/你的用户名/gdufe-campus-network-auto-login/main/ping.sh
+wget https://raw.githubusercontent.com/Jeoitim/gdufe-campus-network-auto-login/main/login.sh
+wget https://raw.githubusercontent.com/Jeoitim/gdufe-campus-network-auto-login/main/ping.sh
 
 # 4. 修改权限
 chmod +x login.sh ping.sh

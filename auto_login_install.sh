@@ -14,7 +14,7 @@ NC='\033[0m'
 
 # 配置文件存放路径
 SCRIPT_DIR="/root/auto_login"
-BASE_URL="https://raw.githubusercontent.com/你的用户名/gdufe-campus-network-auto-login/main"
+BASE_URL="https://raw.githubusercontent.com/Jeoitim/gdufe-campus-network-auto-login/main"
 
 # 打印横幅
 echo "=============================================="
